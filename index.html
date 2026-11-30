@@ -4,6 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Convites CCB">
+  <link rel="manifest" href="manifest.webmanifest">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Gerador de Convites CCB">
   <meta property="og:description" content="Crie e exporte convites digitais CCB em JPG.">
@@ -16,7 +19,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261027">
+  <link rel="stylesheet" href="styles.css?v=20261130">
+  <script defer src="install.js?v=20261130"></script>
   <script defer src="app.js?v=20261027"></script>
 </head>
 <body>
@@ -159,5 +163,22 @@
       <p class="detalhe-exportacao">Programa gerado para o auxílio dos irmãos que precisam elaborar os convites seguindo as normas do Comunicado nº 051-2025- Convites - Sugestão</p>
     </section>
   </main>
+  <dialog id="instalacao-dialogo" class="instalacao-dialogo" aria-labelledby="instalacao-titulo" aria-describedby="instalacao-texto">
+    <img class="instalacao-icone" src="assets/apple-touch-icon.png?v=20261017" alt="" width="72" height="72">
+    <h2 id="instalacao-titulo">Adicionar à tela inicial?</h2>
+    <p id="instalacao-texto">Deseja adicionar o Gerador de Convites CCB à tela inicial do seu celular para acessar mais facilmente?</p>
+    <div id="instalacao-escolhas" class="instalacao-acoes">
+      <button type="button" id="instalacao-sim" class="instalacao-primario">Sim, adicionar</button>
+      <button type="button" id="instalacao-nao" class="instalacao-secundario">Não, obrigado</button>
+    </div>
+    <div id="instalacao-instrucoes" hidden>
+      <ol id="instalacao-passos"></ol>
+      <div class="instalacao-acoes">
+        <button type="button" id="instalacao-concluir" class="instalacao-primario">Já adicionei</button>
+        <button type="button" id="instalacao-fechar" class="instalacao-secundario">Fechar</button>
+      </div>
+    </div>
+    <button type="button" id="instalacao-ja-existe" class="instalacao-link">Já está na minha tela inicial</button>
+  </dialog>
 </body>
 </html>

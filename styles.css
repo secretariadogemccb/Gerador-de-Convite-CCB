@@ -225,3 +225,24 @@ img { max-width: 100%; display: block; }
   .campo-imagem-fundo .ajuste-opacidade .ajuste-topo { flex-direction: column; gap: 4px; }
   .campo-cor-fundo .seletor-cor-fundo { gap: 10px; }
 }
+
+/* Instalação na tela inicial: modal independente do formulário de convites. */
+.instalacao-dialogo {
+  width: min(410px, calc(100% - 32px)); max-height: calc(100% - 32px);
+  margin: auto; padding: 24px 20px 18px; overflow: auto;
+  border: 1px solid #e0e5ea; border-radius: 22px; background: #fff;
+  color: #30343b; text-align: center; box-shadow: 0 16px 50px #0003;
+}
+.instalacao-dialogo::backdrop { background: #17202c88; }
+.instalacao-dialogo [hidden] { display: none !important; }
+.instalacao-icone { margin: 0 auto 12px; border-radius: 16px; object-fit: contain; }
+.instalacao-dialogo h2 { font-size: 23px; line-height: 1.15; color: #243b56; margin-bottom: 10px; }
+.instalacao-dialogo p { font-size: 17px; line-height: 1.45; }
+.instalacao-acoes { display: grid; gap: 10px; margin-top: 20px; }
+.instalacao-acoes button { min-height: 46px; padding: 10px 14px; border-radius: 24px; font-weight: 700; font-size: 17px; cursor: pointer; }
+.instalacao-primario { background: #285782; color: white; border: 1px solid #285782; }
+.instalacao-secundario { background: white; color: #51565c; border: 1px solid #aeb6bf; }
+.instalacao-dialogo button:focus-visible { outline: 3px solid #78a8d7; outline-offset: 3px; }
+.instalacao-link { border: 0; background: transparent; color: #526578; text-decoration: underline; font-size: 14px; min-height: 44px; cursor: pointer; margin-top: 6px; }
+#instalacao-passos { text-align: left; padding-left: 24px; font-size: 16px; line-height: 1.4; margin: 14px 0 0; }
+#instalacao-passos li + li { margin-top: 7px; }
